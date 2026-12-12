@@ -144,6 +144,12 @@ Contact: [info@myproperty.com.pk](mailto:info@myproperty.com.pk)
 
 You are welcome to use these guides and templates in your own business. Suggestions and corrections are welcome through GitHub issues. When suggesting changes, please keep to the principles above: practical, honest, real-estate focused, and without invented statistics or guaranteed outcomes.
 
+## License
+
+The documentation and templates in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode). You may share and adapt them, including commercially, provided you give appropriate credit, link to the license and indicate if changes were made. See [LICENSE](LICENSE).
+
+The My Property name, logo and trademarks are not covered by this license and are not licensed for reuse.
+
 ## Disclaimer
 
 This knowledge base provides general marketing guidance only. It is not legal, financial or investment advice. Property buyers and sellers should verify approvals, titles and documentation with the relevant authorities and seek independent professional advice. Platform features and policies change; always confirm current requirements with the platform concerned.

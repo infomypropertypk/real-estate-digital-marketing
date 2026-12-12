@@ -114,7 +114,7 @@ Ads only create the opportunity. The result depends on what happens next.
 - **Visit booking:** offer specific slots; confirm the day before.
 - **Recording:** status updates in the CRM so marketing can see what each campaign produced.
 
-The separate [real estate lead generation](https://github.com/infomypropertypk/real-estate-lead-generation) knowledge base covers lead conversion in depth.
+The separate [real estate lead generation](https://github.com/infomypropertypk/real-estate-lead-generation) knowledge base covers this in depth, including [lead qualification](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/conversion/lead-qualification.md), [follow-up systems](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/conversion/follow-up-system.md) and [WhatsApp lead conversion](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/conversion/whatsapp-lead-conversion.md). Platform-specific setup is covered in its [Facebook ads](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/advertising/facebook-ads.md) and [Google Search ads](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/advertising/google-search-ads.md) guides.
 
 ## Policy and compliance
 

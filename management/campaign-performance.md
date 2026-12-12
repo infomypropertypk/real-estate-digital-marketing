@@ -119,7 +119,7 @@ Minimum setup for a property business:
 6. A weekly routine to update lead statuses.
 7. A monthly report combining platform data and CRM outcomes (see [social media reporting](social-media-reporting.md)).
 
-The separate [real estate lead generation](https://github.com/infomypropertypk/real-estate-lead-generation) knowledge base covers lead tracking and conversion in more depth.
+The separate [real estate lead generation](https://github.com/infomypropertypk/real-estate-lead-generation) knowledge base covers lead tracking and conversion in more depth; see its guides on [qualified versus unqualified leads](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/fundamentals/qualified-vs-unqualified-leads.md) and [site visit conversion](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/conversion/site-visit-conversion.md), and its [lead tracking template](https://github.com/infomypropertypk/real-estate-lead-generation/blob/main/templates/lead-tracking-template.csv).
 
 ## Reading results correctly
 

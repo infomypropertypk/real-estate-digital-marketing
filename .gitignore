@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local working copies of templates (keep filled-in plans and lead data out of the repo)
+*.local.md
+*.local.csv
+private/
+
+# Secrets and environment files
+.env
+.env.*
